@@ -67,6 +67,10 @@ python -m unittest discover -s scripts -p test_install.py
     ├── java-patterns/
     ├── mysql-patterns/
     ├── observability-check/
+    ├── php-build-resolver/
+    ├── php-lint-workflow/
+    ├── php-patterns/
+    ├── php-testing/
     ├── postgres-patterns/
     ├── pr-summary/
     ├── prompt-optimizer/
@@ -120,6 +124,10 @@ Available skills in the `skills/` directory:
 - `java-patterns`: applies maintainable, version-aware Java patterns for Java 8+, Spring MVC/Spring Boot, Maven/Gradle, MyBatis/JPA, servlet applications, transactions, errors, resources, concurrency, and testing.
 - `mysql-patterns`: applies MySQL and MariaDB production patterns for schema design, migrations, indexes, query performance, transactions, locks, replicas, connection pools, and operational validation.
 - `observability-check`: reviews backend logging, metrics, tracing, error context, cardinality, dashboard or alert hooks, and PII or secret leakage risks for operationally important changes.
+- `php-build-resolver`: Diagnose and fix PHP runtime, Composer dependency, autoload, framework bootstrap and failing PHP test or CI errors with minimal changes.
+- `php-lint-workflow`: Run scoped PHP syntax, formatting and static analysis checks with project tools such as Pint, PHPCS, PHP-CS-Fixer, PHPStan, Larastan or Psalm.
+- `php-patterns`: Apply idiomatic PHP design when implementing, reviewing, or refactoring PHP services, controllers, jobs, and libraries.
+- `php-testing`: Design, write and run PHP unit, integration and feature tests with PHPUnit, Pest or the existing framework test harness.
 - `postgres-patterns`: applies PostgreSQL and Supabase production patterns for schema design, migrations, indexes, query plans, keyset pagination, JSONB, full-text search, transactions, locks, RLS, replicas, and security.
 - `pr-summary`: generates a ready-to-paste pull request title and body from local branch or worktree changes, including JIRA/context/release notes when provided.
 - `prompt-optimizer`: rewrites an explicitly provided rough software request into a scoped, copy-ready Codex prompt using relevant skills and repository conventions; it does not execute the task.
@@ -336,6 +344,10 @@ Each skill can be invoked explicitly by name, for example:
 /java-build-resolver
 /mysql-patterns
 /observability-check
+/php-build-resolver
+/php-lint-workflow
+/php-patterns
+/php-testing
 /postgres-patterns
 /production-readiness-audit
 /python-patterns

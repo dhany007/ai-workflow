@@ -1,0 +1,7 @@
+interface:
+  display_name: "PHP Lint Workflow"
+  short_description: "Check PHP syntax, style and static analysis"
+  default_prompt: "Use $php-lint-workflow to lint the changed PHP files and identify new diagnostics."
+
+policy:
+  allow_implicit_invocation: true
