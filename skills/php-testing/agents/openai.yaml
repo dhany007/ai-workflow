@@ -1,0 +1,7 @@
+interface:
+  display_name: "PHP Testing"
+  short_description: "Write focused PHPUnit and Pest tests"
+  default_prompt: "Use $php-testing to add a regression test for this PHP bug and run it."
+
+policy:
+  allow_implicit_invocation: true

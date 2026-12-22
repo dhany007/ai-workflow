@@ -1,0 +1,7 @@
+interface:
+  display_name: "PHP Build Resolver"
+  short_description: "Resolve PHP runtime and Composer failures"
+  default_prompt: "Use $php-build-resolver to diagnose the first PHP CI failure and verify a minimal fix."
+
+policy:
+  allow_implicit_invocation: true
