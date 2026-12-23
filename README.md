@@ -46,6 +46,7 @@ python -m unittest discover -s scripts -p test_install.py
     ├── accessibility/
     ├── api-contract-review/
     ├── coding-standard/
+    ├── commit/
     ├── data-reconciliation/
     ├── database-migrations/
     ├── deployment-runbook/
@@ -129,6 +130,7 @@ Available skills in the `skills/` directory:
 - `php-patterns`: Apply idiomatic PHP design when implementing, reviewing, or refactoring PHP services, controllers, jobs, and libraries.
 - `php-testing`: Design, write and run PHP unit, integration and feature tests with PHPUnit, Pest or the existing framework test harness.
 - `postgres-patterns`: applies PostgreSQL and Supabase production patterns for schema design, migrations, indexes, query plans, keyset pagination, JSONB, full-text search, transactions, locks, RLS, replicas, and security.
+- `commit` drafts concise `type(module): short description` messages from staged changes and creates local commits on request.
 - `pr-summary`: generates a ready-to-paste pull request title and body from local branch or worktree changes, including JIRA/context/release notes when provided.
 - `prompt-optimizer`: rewrites an explicitly provided rough software request into a scoped, copy-ready Codex prompt using relevant skills and repository conventions; it does not execute the task.
 - `production-readiness-audit`: audits build evidence, runtime health, security, data safety, observability, performance, deployment, rollback, and documentation before staging, stakeholder testing, or production cutover.
