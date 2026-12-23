@@ -1,0 +1,7 @@
+interface:
+  display_name: "Commit"
+  short_description: "Write concise Git commit messages from actual changes"
+  default_prompt: "Use $commit to draft a one-line commit message for my staged changes."
+
+policy:
+  allow_implicit_invocation: true
